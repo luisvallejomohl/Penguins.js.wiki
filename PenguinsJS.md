@@ -1,4 +1,3 @@
-# `PenguinsJS(...)`
 The `PenguinsJS` function returns a Penguins.js object containing information about elements.
 Syntax:
 `PenguinsJS('[CSS selector]')`
